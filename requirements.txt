@@ -1,0 +1,56 @@
+# VoiceEmotionAI - Python Requirements
+# =====================================
+
+# Web Framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+Werkzeug==2.3.7
+
+# Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+joblib>=1.3.0
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+audioread>=3.0.0
+
+# Data Processing
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# Image/Pattern Recognition
+scikit-image>=0.21.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Utilities
+tqdm>=4.65.0
+click>=8.1.0
+python-dotenv>=1.0.0
+pathlib2>=2.3.7
+
+# Development & Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.7.0
+flake8>=6.0.0
+
+# Optional: Jupyter for notebooks
+jupyter>=1.0.0
+ipywidgets>=8.1.0
+notebook>=6.5.0
+
+# Optional: Advanced ML
+optuna>=3.3.0
+umap-learn>=0.5.0
+yellowbrick>=1.5

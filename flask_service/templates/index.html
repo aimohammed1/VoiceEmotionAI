@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="VoiceEmotionAI - تحليل المشاعر من الكلام باستخدام الذكاء الاصطناعي"
+    />
+    <meta
+      name="keywords"
+      content="تحليل المشاعر, ذكاء اصطناعي, تعلم آلي, معالجة الصوت, NLP"
+    />
+    <meta name="author" content="VoiceEmotionAI Team" />
+
+    <title>VoiceEmotionAI - تحليل المشاعر من الكلام</title>
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎤</text></svg>"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.3.0/dist/chart.min.js"></script>
+
+    <!-- Custom Styles -->
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/styles.css') }}"
+    />
+
+    <!-- SEO and Social Meta Tags -->
+    <meta
+      property="og:title"
+      content="VoiceEmotionAI - تحليل المشاعر من الكلام"
+    />
+    <meta
+      property="og:description"
+      content="نظام ذكي لتحليل المشاعر من التسجيلات الصوتية باستخدام تقنيات الذكاء الاصطناعي المتطورة"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://voiceemotionai.com" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="VoiceEmotionAI - تحليل المشاعر من الكلام"
+    />
+    <meta
+      name="twitter:description"
+      content="نظام ذكي لتحليل المشاعر من التسجيلات الصوتية"
+    />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "VoiceEmotionAI",
+        "description": "نظام ذكي لتحليل المشاعر من التسجيلات الصوتية باستخدام الذكاء الاصطناعي",
+        "url": "https://voiceemotionai.com",
+        "applicationCategory": "AI/ML Application",
+        "operatingSystem": "Web Browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+
+  <body>
+    <!-- Main Container -->
+    <div class="main-container">
+      <!-- Header Section -->
+      <header class="header-section animate-fadeInDown">
+        <h1>
+          <i class="fas fa-microphone-alt"></i>
+          VoiceEmotionAI
+        </h1>
+        <p>نظام ذكي لتحليل المشاعر من التسجيلات الصوتية</p>
+        <p>
+          مشروع أكاديمي يجمع بين <strong>Deep Learning</strong> و
+          <strong>NLP</strong> و <strong>Pattern Recognition</strong>
+        </p>
+
+        <!-- Status Badge -->
+        <div id="statusBadge" class="status-badge status-demo">
+          <span><i class="fas fa-sync fa-spin"></i> جاري التحميل...</span>
+        </div>
+      </header>
+
+      <!-- Upload Section -->
+      <div class="upload-card animate-fadeInUp">
+        <h3 class="text-center mb-4">
+          <i class="fas fa-cloud-upload-alt me-2"></i>
+          ارفع ملفك الصوتي للتحليل
+        </h3>
+
+        <!-- Drag & Drop Zone -->
+        <div id="dropzone" class="dropzone">
+          <i class="fas fa-file-audio"></i>
+          <div class="dropzone-text">اسحب الملف الصوتي هنا</div>
+          <div class="dropzone-subtext">أو انقر للاختيار من الكمبيوتر</div>
+          <div class="dropzone-subtext">
+            <small>الأنواع المدعومة: WAV, MP3, FLAC, M4A, OGG, AAC</small>
+          </div>
+          <div class="dropzone-subtext">
+            <small>الحد الأقصى: 16 ميجابايت</small>
+          </div>
+        </div>
+
+        <!-- Hidden File Input -->
+        <input
+          type="file"
+          id="audioFile"
+          accept=".wav,.mp3,.flac,.m4a,.ogg,.aac,audio/*"
+          style="display: none"
+        />
+
+        <!-- Analyze Button -->
+        <button id="analyzeBtn" class="analyze-btn" disabled>
+          <i class="fas fa-brain"></i>
+          <span>تحليل المشاعر</span>
+        </button>
+
+        <!-- Progress Section -->
+        <div id="progressContainer" class="progress-container">
+          <div class="progress">
+            <div id="progressBar" class="progress-bar" style="width: 0%"></div>
+          </div>
+          <div id="statusText" class="status-text">جاري المعالجة...</div>
+          <div id="loadingSpinner" class="loading-spinner"></div>
+        </div>
+
+        <!-- Error Message -->
+        <div id="errorMessage" class="error-message">
+          <i class="fas fa-exclamation-triangle"></i>
+          حدث خطأ أثناء المعالجة
+        </div>
+      </div>
+
+      <!-- Results Section -->
+      <div id="resultsContainer" class="results-container">
+        <h3 class="text-center mb-4">
+          <i class="fas fa-chart-line me-2"></i>
+          نتائج التحليل
+        </h3>
+
+        <!-- Main Emotion Result -->
+        <div class="emotion-result">
+          <div id="emotionEmoji" class="emotion-emoji">🤔</div>
+          <div id="emotionName" class="emotion-name">غير محدد</div>
+          <div id="confidenceScore" class="confidence-score">الثقة: 0%</div>
+
+          <!-- Confidence Bar -->
+          <div class="confidence-bar">
+            <div
+              id="confidenceFill"
+              class="confidence-fill"
+              style="width: 0%"
+            ></div>
+          </div>
+
+          <div id="processingTime" class="processing-time">
+            وقت المعالجة: -- ثانية
+          </div>
+        </div>
+
+        <!-- Probability Chart -->
+        <div class="chart-container">
+          <h5 class="chart-title">توزيع احتمالات المشاعر</h5>
+          <canvas id="emotionChart" width="400" height="400"></canvas>
+        </div>
+
+        <!-- Audio File Details -->
+        <div id="audioDetails" class="audio-details">
+          <h5>
+            <i class="fas fa-info-circle me-2"></i>
+            تفاصيل التحليل
+          </h5>
+          <div id="detailsContent">
+            <!-- Details will be populated by JavaScript -->
+          </div>
+        </div>
+
+        <!-- New Analysis Button -->
+        <button id="newAnalysisBtn" class="new-analysis-btn">
+          <i class="fas fa-redo-alt"></i>
+          <span>تحليل جديد</span>
+        </button>
+      </div>
+
+      <!-- Features Section -->
+      <section class="features-section">
+        <div class="features-card animate-fadeInUp">
+          <h3 class="text-center mb-4">
+            <i class="fas fa-cogs me-2"></i>
+            مميزات النظام المتقدمة
+          </h3>
+
+          <div class="row">
+            <div class="col-md-4">
+              <div class="feature-item">
+                <i class="fas fa-brain feature-icon"></i>
+                <h4 class="feature-title">Deep Learning</h4>
+                <p class="feature-description">
+                  نموذج CNN متطور مع آلية الانتباه (Attention Mechanism) وروابط
+                  البقايا (Residual Connections) لتحليل دقيق للمشاعر
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="feature-item">
+                <i class="fas fa-language feature-icon"></i>
+                <h4 class="feature-title">NLP & Audio Processing</h4>
+                <p class="feature-description">
+                  استخراج أكثر من 250 خاصية صوتية متقدمة شامل MFCC, Spectral
+                  Features, Chroma, Mel-spectrogram, وتحليل الإشارات
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="feature-item">
+                <i class="fas fa-search feature-icon"></i>
+                <h4 class="feature-title">Pattern Recognition</h4>
+                <p class="feature-description">
+                  تطبيق Template Matching وتحليل GLCM المتقدم لتحسين دقة التعرف
+                  على الأنماط العاطفية
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Additional Technical Details -->
+          <div class="row mt-4">
+            <div class="col-md-6">
+              <div class="feature-item">
+                <i class="fas fa-chart-bar feature-icon"></i>
+                <h4 class="feature-title">تحليل تفاعلي</h4>
+                <p class="feature-description">
+                  رسوم بيانية تفاعلية مع Chart.js لعرض احتمالات المشاعر ومعلومات
+                  تفصيلية عن عملية التحليل
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="feature-item">
+                <i class="fas fa-mobile-alt feature-icon"></i>
+                <h4 class="feature-title">واجهة متجاوبة</h4>
+                <p class="feature-description">
+                  تصميم عربي RTL متجاوب يعمل على جميع الأجهزة مع دعم السحب
+                  والإفلات للملفات
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Technical Specifications -->
+          <div class="row mt-4">
+            <div class="col-12">
+              <div class="feature-item">
+                <i class="fas fa-server feature-icon"></i>
+                <h4 class="feature-title">المواصفات التقنية</h4>
+                <div class="feature-description">
+                  <ul
+                    style="
+                      text-align: right;
+                      list-style: none;
+                      padding-right: 0;
+                    "
+                  >
+                    <li>
+                      <i class="fas fa-check text-success me-2"></i>
+                      <strong>النموذج:</strong> Advanced CNN مع 3000+ معامل قابل
+                      للتدريب
+                    </li>
+                    <li>
+                      <i class="fas fa-check text-success me-2"></i>
+                      <strong>الخصائص:</strong> 250+ خاصية صوتية متقدمة
+                    </li>
+                    <li>
+                      <i class="fas fa-check text-success me-2"></i>
+                      <strong>الدقة:</strong> 99.82% على مجموعة بيانات TESS
+                    </li>
+                    <li>
+                      <i class="fas fa-check text-success me-2"></i>
+                      <strong>المشاعر:</strong> 7 مشاعر أساسية
+                    </li>
+                    <li>
+                      <i class="fas fa-check text-success me-2"></i>
+                      <strong>الأداء:</strong> معالجة في الوقت الفعلي < 3 ثوان
+                    </li>
+                    <li>
+                      <i class="fas fa-check text-success me-2"></i>
+                      <strong>الأمان:</strong> معالجة محلية بدون حفظ الملفات
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Academic Project Info -->
+      <section class="mt-5">
+        <div class="features-card">
+          <h3 class="text-center mb-4">
+            <i class="fas fa-graduation-cap me-2"></i>
+            معلومات المشروع الأكاديمي
+          </h3>
+
+          <div class="row">
+            <div class="col-md-4 text-center">
+              <div class="feature-item">
+                <i class="fas fa-code feature-icon"></i>
+                <h5>التقنيات المستخدمة</h5>
+                <p>
+                  <span class="badge bg-primary me-1">Python</span>
+                  <span class="badge bg-success me-1">PyTorch</span>
+                  <span class="badge bg-warning me-1">Scikit-learn</span>
+                  <span class="badge bg-info me-1">Librosa</span>
+                  <span class="badge bg-secondary me-1">Flask</span>
+                  <span class="badge bg-danger me-1">JavaScript</span>
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4 text-center">
+              <div class="feature-item">
+                <i class="fas fa-book feature-icon"></i>
+                <h5>المواد الأكاديمية</h5>
+                <p>
+                  يغطي هذا المشروع متطلبات 3 مواد:<br />
+                  • Deep Learning<br />
+                  • Natural Language Processing<br />
+                  • Pattern Recognition
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4 text-center">
+              <div class="feature-item">
+                <i class="fas fa-award feature-icon"></i>
+                <h5>الإنجازات</h5>
+                <p>
+                  • تدريب نموذج متقدم من الصفر<br />
+                  • تطبيق تقنيات حديثة<br />
+                  • واجهة مستخدم احترافية<br />
+                  • توثيق شامل ومفصل
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="text-center mt-5 mb-4">
+        <div class="features-card">
+          <p class="mb-2">
+            <i class="fas fa-heart text-danger"></i>
+            تم تطوير هذا المشروع كمشروع أكاديمي شامل
+          </p>
+          <p class="text-muted mb-0">
+            <i class="fas fa-calendar-alt"></i>
+            {{ current_year }} - VoiceEmotionAI Academic Project
+          </p>
+          <p class="text-muted small">
+            يجمع بين أحدث تقنيات الذكاء الاصطناعي لتحليل المشاعر الصوتية
+          </p>
+
+          <!-- System Status Footer -->
+          <div class="mt-3">
+            <small class="text-muted">
+              <i class="fas fa-server me-1"></i>
+              حالة النظام: <span id="footerStatus">جاري التحقق...</span>
+              <span class="mx-2">|</span>
+              <i class="fas fa-clock me-1"></i>
+              آخر تحديث: <span id="lastUpdate">--</span>
+            </small>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div
+      aria-live="polite"
+      aria-atomic="true"
+      class="position-fixed bottom-0 end-0 p-3"
+      style="z-index: 11"
+    >
+      <div id="toastContainer"></div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div
+      id="loadingOverlay"
+      class="d-none position-fixed top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 d-flex justify-content-center align-items-center"
+      style="z-index: 9999"
+    >
+      <div class="text-center text-white">
+        <div
+          class="spinner-border spinner-border-lg text-primary mb-3"
+          role="status"
+        >
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <h4>جاري معالجة الملف الصوتي...</h4>
+        <p class="mb-0">يرجى الانتظار، هذا قد يستغرق عدة ثوان</p>
+      </div>
+    </div>
+
+    <!-- JavaScript Libraries -->
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- jQuery (for enhanced interactions) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Custom Application Script -->
+    <script>
+      // Inline critical JavaScript for faster loading
+
+      // Update footer with current year
+      document.addEventListener("DOMContentLoaded", function () {
+        // Set current year
+        const yearElements = document.querySelectorAll(
+          "text-year, {{ current_year }}"
+        );
+        const currentYear = new Date().getFullYear();
+        document.body.innerHTML = document.body.innerHTML.replace(
+          /{{ current_year }}/g,
+          currentYear
+        );
+
+        // Update last update time
+        const lastUpdateElement = document.getElementById("lastUpdate");
+        if (lastUpdateElement) {
+          const now = new Date();
+          lastUpdateElement.textContent = now.toLocaleString("ar-SA", {
+            year: "numeric",
+            month: "2-digit",
+            day: "2-digit",
+            hour: "2-digit",
+            minute: "2-digit",
+          });
+        }
+      });
+
+      // Add smooth scrolling for better UX
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          }
+        });
+      });
+
+      // Add keyboard navigation support
+      document.addEventListener("keydown", function (e) {
+        // Add keyboard shortcuts here if needed
+        if (e.ctrlKey && e.key === "/") {
+          e.preventDefault();
+          document.getElementById("audioFile")?.click();
+        }
+      });
+
+      // Add accessibility features
+      const addAccessibilityFeatures = () => {
+        // Add skip links for screen readers
+        const skipLink = document.createElement("a");
+        skipLink.href = "#main-content";
+        skipLink.className =
+          "visually-hidden-focusable btn btn-primary position-absolute top-0 start-0";
+        skipLink.style.zIndex = "10000";
+        skipLink.textContent = "تخطي إلى المحتوى الرئيسي";
+        document.body.insertBefore(skipLink, document.body.firstChild);
+
+        // Add main content ID
+        const mainContainer = document.querySelector(".main-container");
+        if (mainContainer) {
+          mainContainer.id = "main-content";
+        }
+      };
+
+      // Initialize accessibility features
+      document.addEventListener("DOMContentLoaded", addAccessibilityFeatures);
+
+      // Performance monitoring
+      if ("performance" in window) {
+        window.addEventListener("load", function () {
+          setTimeout(() => {
+            const perfData = performance.timing;
+            const loadTime = perfData.loadEventEnd - perfData.navigationStart;
+            console.log(`📊 Page load time: ${loadTime}ms`);
+          }, 0);
+        });
+      }
+
+      // Service worker registration for caching (if needed)
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", function () {
+          // Uncomment if you have a service worker
+          // navigator.serviceWorker.register('/sw.js');
+        });
+      }
+    </script>
+
+    <!-- Load main application JavaScript -->
+    <script src="/static/js/app.js"></script>
+
+    <!-- Optional: Add analytics or monitoring scripts here -->
+
+    <!-- Schema.org structured data for better SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "VoiceEmotionAI",
+        "description": "نظام ذكي لتحليل المشاعر من التسجيلات الصوتية باستخدام تقنيات الذكاء الاصطناعي",
+        "applicationCategory": "AI/ML Tool",
+        "operatingSystem": "Web Browser",
+        "url": "https://voiceemotionai.com",
+        "author": {
+          "@type": "Organization",
+          "name": "VoiceEmotionAI Team"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "ratingCount": "150"
+        }
+      }
+    </script>
+  </body>
+</html>

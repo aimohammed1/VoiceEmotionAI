@@ -1,0 +1,146 @@
+2025-09-24 22:09:14,599 - __main__ - INFO - Demo Mode: OFF
+2025-09-24 22:09:14,599 - __main__ - INFO - Model Loaded: NO
+2025-09-24 22:09:14,753 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.43.83:5000
+2025-09-24 22:09:14,753 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 22:09:20,335 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:09:20] "GET / HTTP/1.1" 200 -
+2025-09-24 22:09:21,308 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:09:21] "GET /static/css/styles.css HTTP/1.1" 200 -
+2025-09-24 22:09:21,472 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:09:21] "GET /static/js/app.js HTTP/1.1" 200 -
+2025-09-24 22:09:22,452 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:09:22] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:14:23,214 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:14:23] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:19:23,224 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:19:23] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:24:23,230 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:24:23] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:29:23,220 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:29:23] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:30:29,186 - __main__ - INFO - Demo Mode: OFF
+2025-09-24 22:30:29,188 - __main__ - INFO - Model Loaded: NO
+2025-09-24 22:30:29,384 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-24 22:30:29,393 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 22:30:33,589 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:30:33] "GET / HTTP/1.1" 200 -
+2025-09-24 22:30:34,267 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:30:34] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 22:30:34,548 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:30:34] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-09-24 22:30:34,947 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:30:34] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:33:46,054 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:33:46] "GET / HTTP/1.1" 200 -
+2025-09-24 22:33:46,430 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:33:46] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 22:33:46,673 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:33:46] "GET /static/js/app.js HTTP/1.1" 200 -
+2025-09-24 22:34:44,256 - __main__ - INFO - Demo Mode: OFF
+2025-09-24 22:34:44,258 - __main__ - INFO - Model Loaded: NO
+2025-09-24 22:34:44,683 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-24 22:34:44,685 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 22:34:50,104 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:34:50] "GET / HTTP/1.1" 200 -
+2025-09-24 22:34:54,894 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:34:54] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-09-24 22:34:54,910 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:34:54] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 22:40:27,556 - __main__ - INFO - Demo Mode: OFF
+2025-09-24 22:40:27,558 - __main__ - INFO - Model Loaded: NO
+2025-09-24 22:40:27,705 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-24 22:40:27,706 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 22:40:31,511 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:40:31] "GET / HTTP/1.1" 200 -
+2025-09-24 22:40:31,534 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:40:31] "GET / HTTP/1.1" 200 -
+2025-09-24 22:40:32,606 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:40:32] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 22:40:32,611 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:40:32] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 22:40:32,938 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:40:32] "GET /static/js/app.js HTTP/1.1" 200 -
+2025-09-24 22:40:32,952 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:40:32] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-09-24 22:40:33,001 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:40:33] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:40:33,127 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:40:33] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:41:02,632 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:41:02] "GET / HTTP/1.1" 200 -
+2025-09-24 22:41:02,728 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:41:02] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 22:41:02,834 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:41:02] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-09-24 22:41:03,106 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:41:03] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:43:50,959 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:43:50] "GET / HTTP/1.1" 200 -
+2025-09-24 22:43:51,099 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:43:51] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 22:43:51,165 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:43:51] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-09-24 22:43:51,648 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:43:51] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:44:15,471 - __main__ - INFO - Demo Mode: OFF
+2025-09-24 22:44:15,471 - __main__ - INFO - Model Loaded: NO
+2025-09-24 22:44:15,549 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-24 22:44:15,550 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 22:44:29,036 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:44:29] "GET / HTTP/1.1" 200 -
+2025-09-24 22:44:30,158 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:44:30] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-09-24 22:44:30,181 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:44:30] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:45:08,575 - __main__ - INFO - File saved: 20250924_224508_wav
+2025-09-24 22:46:10,557 - __main__ - INFO - File saved: 20250924_224610_wav
+2025-09-24 22:46:47,059 - __main__ - INFO - Prediction completed for wav: Error (0.000) in 0.00s
+2025-09-24 22:46:47,059 - __main__ - INFO - Prediction completed for wav: Error (0.000) in 0.00s
+2025-09-24 22:46:47,070 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:46:47] "POST /api/predict HTTP/1.1" 200 -
+2025-09-24 22:46:47,067 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:46:47] "POST /api/predict HTTP/1.1" 200 -
+2025-09-24 22:49:30,215 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:49:30] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:50:05,366 - __main__ - INFO - Demo Mode: OFF
+2025-09-24 22:50:05,378 - __main__ - INFO - Model Loaded: NO
+2025-09-24 22:50:05,544 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-24 22:50:05,547 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 22:50:08,114 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:50:08] "GET / HTTP/1.1" 200 -
+2025-09-24 22:50:09,108 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:50:09] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 22:50:09,124 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:50:09] "GET /static/js/app.js HTTP/1.1" 200 -
+2025-09-24 22:50:09,411 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:50:09] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:51:47,061 - __main__ - INFO - Demo Mode: OFF
+2025-09-24 22:51:47,061 - __main__ - INFO - Model Loaded: NO
+2025-09-24 22:51:47,131 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-24 22:51:47,134 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 22:51:50,310 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:51:50] "GET / HTTP/1.1" 200 -
+2025-09-24 22:51:51,254 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:51:51] "GET /static/css/styles.css HTTP/1.1" 200 -
+2025-09-24 22:51:51,335 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:51:51] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-09-24 22:51:51,924 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:51:51] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:52:07,720 - __main__ - INFO - File saved: 20250924_225207_wav
+2025-09-24 22:52:18,833 - __main__ - INFO - Prediction completed for wav: Error (0.000) in 0.00s
+2025-09-24 22:52:18,833 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:52:18] "POST /api/predict HTTP/1.1" 200 -
+2025-09-24 22:56:52,223 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:56:52] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:57:18,003 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:57:18] "GET / HTTP/1.1" 200 -
+2025-09-24 22:57:18,069 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:57:18] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 22:57:18,079 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:57:18] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-09-24 22:57:18,234 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:57:18] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:59:24,497 - __main__ - INFO - Demo Mode: OFF
+2025-09-24 22:59:24,497 - __main__ - INFO - Model Loaded: NO
+2025-09-24 22:59:24,550 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-24 22:59:24,551 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 22:59:28,054 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:59:28] "GET / HTTP/1.1" 200 -
+2025-09-24 22:59:29,365 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:59:29] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 22:59:30,597 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:59:30] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-09-24 22:59:30,771 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:59:30] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 22:59:49,038 - __main__ - INFO - File saved: 20250924_225949_wav
+2025-09-24 22:59:58,418 - __main__ - INFO - Prediction completed for wav: Neutral (0.261) in 9.24s
+2025-09-24 22:59:58,418 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 22:59:58] "POST /api/predict HTTP/1.1" 200 -
+2025-09-24 23:00:02,606 - __main__ - INFO - File saved: 20250924_230002_wav
+2025-09-24 23:00:03,579 - __main__ - INFO - Prediction completed for wav: Pleasant_Surprise (0.265) in 0.97s
+2025-09-24 23:00:03,579 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:00:03] "POST /api/predict HTTP/1.1" 200 -
+2025-09-24 23:00:28,447 - __main__ - INFO - File saved: 20250924_230028_wav
+2025-09-24 23:00:30,051 - __main__ - INFO - Prediction completed for wav: Neutral (0.351) in 1.60s
+2025-09-24 23:00:30,055 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:00:30] "POST /api/predict HTTP/1.1" 200 -
+2025-09-24 23:01:30,695 - __main__ - INFO - File saved: 20250924_230130_wav
+2025-09-24 23:01:32,028 - __main__ - INFO - Prediction completed for wav: Pleasant_Surprise (0.447) in 1.33s
+2025-09-24 23:01:32,028 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:01:32] "POST /api/predict HTTP/1.1" 200 -
+2025-09-24 23:04:31,219 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:04:31] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 23:05:59,608 - __main__ - INFO - Demo Mode: OFF
+2025-09-24 23:05:59,618 - __main__ - INFO - Model Loaded: NO
+2025-09-24 23:06:00,083 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-24 23:06:00,110 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 23:06:04,631 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:06:04] "GET / HTTP/1.1" 200 -
+2025-09-24 23:06:06,309 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:06:06] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 23:06:06,470 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:06:06] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-09-24 23:06:06,944 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:06:06] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 23:06:21,959 - __main__ - INFO - File saved: 20250924_230621_wav
+2025-09-24 23:06:31,589 - __main__ - INFO - Prediction completed for wav: Neutral (0.268) in 9.63s
+2025-09-24 23:06:31,606 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:06:31] "POST /api/predict HTTP/1.1" 200 -
+2025-09-24 23:10:11,942 - __main__ - INFO - Demo Mode: OFF
+2025-09-24 23:10:11,942 - __main__ - INFO - Model Loaded: NO
+2025-09-24 23:10:12,008 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-24 23:10:12,010 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 23:10:15,655 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:10:15] "GET / HTTP/1.1" 200 -
+2025-09-24 23:10:16,472 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:10:16] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 23:10:16,672 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:10:16] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-09-24 23:10:17,029 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:10:17] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 23:10:24,570 - __main__ - INFO - File saved: 20250924_231024_wav
+2025-09-24 23:10:37,728 - __main__ - INFO - Prediction completed for wav: Fear (0.422) in 13.16s
+2025-09-24 23:10:37,728 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:10:37] "POST /api/predict HTTP/1.1" 200 -
+2025-09-24 23:12:17,708 - __main__ - INFO - File saved: 20250924_231217_wav
+2025-09-24 23:12:20,198 - __main__ - INFO - Prediction completed for wav: Angry (0.284) in 2.48s
+2025-09-24 23:12:20,212 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:12:20] "POST /api/predict HTTP/1.1" 200 -

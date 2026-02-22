@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoiceEmotionAI - نتيجة التحليل</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.3.0/dist/chart.min.js"></script>
+</head>
+<body>
+    <div class="main-container">
+        <header class="header-section animate-fadeInDown">
+            <h1><i class="fas fa-chart-line"></i> نتيجة التحليل</h1>
+            <p>معرف الطلب: <strong>{{ request_id }}</strong></p>
+        </header>
+
+        {% if result %}
+        <div class="results-container" style="display: block;">
+            <!-- Main Emotion Result -->
+            <div class="emotion-result">
+                <div class="emotion-emoji">{{ {'happy': '😊', 'sad': '😢', 'angry': '😠', 'fear': '😰', 'disgust': '🤢', 'pleasant_surprise': '😲', 'neutral': '😐'}.get(result.emotion, '🤔') }}</div>
+                <div class="emotion-name">{{ {'happy': 'سعادة', 'sad': 'حزن', 'angry': 'غضب', 'fear': 'خوف', 'disgust': 'اشمئزاز', 'pleasant_surprise': 'مفاجأة سارة', 'neutral': 'حياد'}.get(result.emotion, result.emotion) }}</div>
+                <div class="confidence-score">الثقة: {{ "%.1f"|format(result.confidence * 100) }}%</div>
+                <div class="confidence-bar">
+                    <div class="confidence-fill" style="width: {{ result.confidence * 100 }}%"></div>
+                </div>
+                <div class="processing-time">وقت المعالجة: {{ "%.2f"|format(result.processing_time) }} ثانية</div>
+            </div>
+
+            <!-- Probability Chart -->
+            <div class="chart-container">
+                <h5 class="chart-title">توزيع احتمالات المشاعر</h5>
+                <canvas id="emotionChart"></canvas>
+            </div>
+
+            <!-- Analysis Details -->
+            <div class="audio-details">
+                <h5><i class="fas fa-info-circle me-2"></i> تفاصيل التحليل</h5>
+                <div id="detailsContent">
+                    <div class="detail-item"><span class="detail-label">اسم الملف:</span><span class="detail-value">{{ result.upload_filename }}</span></div>
+                    <div class="detail-item"><span class="detail-label">حجم الملف:</span><span class="detail-value">{{ "%.2f"|format(result.file_size / 1024) }} KB</span></div>
+                    <div class="detail-item"><span class="detail-label">دقة النموذج:</span><span class="detail-value">{{ "%.1f"|format(result.model_accuracy * 100) }}%</span></div>
+                    <div class="detail-item"><span class="detail-label">عدد الخصائص:</span><span class="detail-value">{{ result.feature_count }}</span></div>
+                </div>
+            </div>
+
+            <!-- Raw JSON Output -->
+            <div class="features-card" style="margin-top: 30px;">
+                <h3 class="text-center mb-4"><i class="fas fa-code me-2"></i> البيانات الخام (JSON)</h3>
+                <pre style="text-align: left; direction: ltr; background-color: #f4f4f4; padding: 15px; border-radius: 8px;"><code>{{ result | tojson(indent=4) }}</code></pre>
+            </div>
+            
+            <a href="/" class="new-analysis-btn" style="display: block; width: fit-content; margin: 30px auto 0;">
+                <i class="fas fa-redo-alt"></i>
+                <span>تحليل جديد</span>
+            </a>
+        </div>
+        {% else %}
+        <div class="upload-card text-center">
+            <h3><i class="fas fa-exclamation-triangle text-danger"></i> خطأ</h3>
+            <p>لم يتم العثور على نتيجة التحليل. قد تكون الجلسة قد انتهت صلاحيتها.</p>
+            <a href="/" class="new-analysis-btn" style="display: inline-block; margin-top: 20px;">العودة للصفحة الرئيسية</a>
+        </div>
+        {% endif %}
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const resultData = {{ result | tojson }};
+            if (resultData && resultData.probabilities) {
+                const ctx = document.getElementById('emotionChart').getContext('2d');
+                const emotions = Object.keys(resultData.probabilities);
+                const values = emotions.map(e => resultData.probabilities[e] * 100);
+                const translations = {{ CONFIG.EMOTIONS.translations | tojson }};
+                const colors = {{ CONFIG.EMOTIONS.colors | tojson }};
+                
+                new Chart(ctx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: emotions.map(e => translations[e.toLowerCase()] || e),
+                        datasets: [{
+                            data: values,
+                            backgroundColor: emotions.map(e => colors[e.toLowerCase()] || '#ccc'),
+                            borderColor: '#ffffff',
+                            borderWidth: 3
+                        }]
+                    },
+                    options: { responsive: true, maintainAspectRatio: false, legend: { position: 'bottom' } }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

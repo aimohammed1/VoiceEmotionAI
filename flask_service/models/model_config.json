@@ -1,0 +1,24 @@
+{
+  "model_architecture": "AdvancedEmotionCNN",
+  "input_size": 277,
+  "num_classes": 7,
+  "dropout_rate": 0.4,
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "pleasant_surprise",
+    "sad"
+  ],
+  "feature_count": 277,
+  "final_accuracy": 0.9982142857142857,
+  "training_epochs": 67,
+  "best_val_accuracy": 1.0,
+  "best_val_loss": 0.0005614229199376755,
+  "model_parameters": 339464,
+  "creation_date": "2025-09-24 18:27:36",
+  "dataset_size": 2800,
+  "training_time_minutes": 0.8432909965515136
+}

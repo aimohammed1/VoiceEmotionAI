@@ -1,0 +1,47 @@
+2025-09-24 23:38:56,911 - __main__ - INFO - Demo Mode: OFF
+2025-09-24 23:38:56,912 - __main__ - INFO - Model Loaded: YES
+2025-09-24 23:38:56,915 - __main__ - INFO - Cleaned up old file: .gitkeep
+2025-09-24 23:38:56,988 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.43.83:5000
+2025-09-24 23:38:56,988 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 23:39:04,753 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:39:04] "GET / HTTP/1.1" 200 -
+2025-09-24 23:39:05,683 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:39:05] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 23:39:05,801 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:39:05] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-09-24 23:39:06,150 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:39:06] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 23:39:14,236 - __main__ - INFO - File saved: 20250924_233914_wav
+2025-09-24 23:39:25,376 - __main__ - INFO - Prediction for wav: Error (0.000) in 0.00s
+2025-09-24 23:39:25,384 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:39:25] "POST /api/predict HTTP/1.1" 200 -
+2025-09-24 23:43:25,853 - __main__ - INFO - Demo Mode: OFF
+2025-09-24 23:43:25,853 - __main__ - INFO - Model Loaded: YES
+2025-09-24 23:43:25,922 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.43.83:5000
+2025-09-24 23:43:25,923 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 23:43:31,235 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:43:31] "GET / HTTP/1.1" 200 -
+2025-09-24 23:43:32,722 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:43:32] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 23:43:32,740 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:43:32] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-09-24 23:43:33,095 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:43:33] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 23:43:41,317 - __main__ - INFO - File saved: 20250924_234341_wav
+2025-09-24 23:43:54,288 - __main__ - INFO - Prediction for wav: Disgust (0.284) in 12.97s
+2025-09-24 23:43:54,304 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:43:54] "POST /api/predict HTTP/1.1" 200 -
+2025-09-24 23:44:36,663 - __main__ - INFO - File saved: 20250924_234436_wav
+2025-09-24 23:44:38,728 - __main__ - INFO - Prediction for wav: Pleasant_Surprise (0.272) in 2.06s
+2025-09-24 23:44:38,728 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:44:38] "POST /api/predict HTTP/1.1" 200 -
+2025-09-24 23:48:33,214 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:48:33] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 23:50:10,729 - __main__ - INFO - Demo Mode: OFF
+2025-09-24 23:50:10,730 - __main__ - INFO - Model Loaded: YES
+2025-09-24 23:50:10,842 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.43.83:5000
+2025-09-24 23:50:10,842 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 23:50:16,097 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:50:16] "GET / HTTP/1.1" 200 -
+2025-09-24 23:50:18,394 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:50:18] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-09-24 23:50:18,394 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:50:18] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2025-09-24 23:50:18,763 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:50:18] "GET /api/health HTTP/1.1" 200 -
+2025-09-24 23:50:29,528 - __main__ - INFO - File saved: 20250924_235029_wav
+2025-09-24 23:50:40,904 - __main__ - INFO - Prediction for wav: Disgust (0.304) in 11.37s
+2025-09-24 23:50:40,904 - werkzeug - INFO - 127.0.0.1 - - [24/Sep/2025 23:50:40] "POST /api/predict HTTP/1.1" 200 -

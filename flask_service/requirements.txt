@@ -1,0 +1,12 @@
+flask
+flask-cors
+librosa
+numpy
+soundfile
+torch
+scikit-learn
+joblib
+scikit-image
+scipy
+werkzeug
+python-dotenv
